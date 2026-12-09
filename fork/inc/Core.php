@@ -54,7 +54,7 @@ class Core {
 	private function run_hooks() {
 		add_action( 'after_setup_theme', array( $this, 'setup' ) );
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue' ) );
-		add_action( 'enqueue_block_editor_assets', array( $this, 'add_editor_styles' ) );
+		add_action( 'enqueue_block_assets', array( $this, 'add_editor_styles' ) );
 	}
 
 	/**
@@ -105,6 +105,10 @@ class Core {
 	 * @return void
 	 */
 	public function add_editor_styles() {
+		if ( ! is_admin() ) {
+			return;
+		}
+
 		Assets_Manager::enqueue_style( Assets_Manager::ASSETS_SLUGS['editor-css'], 'editor' );
 	}
 }

@@ -1,3 +1,15 @@
+##### [Version 1.0.17](https://github.com/Codeinwp/fork/compare/v1.0.16...v1.0.17) (2026-12-09)
+
+- Fixed the FSE Design Pack recommendation card after inserting patterns
+- Improve loading and configuration for front page and editor styles
+- Made it easier to contact support and find answers
+- Fixed Fork translations loading too early on every page.
+- Fixed the front page hero pattern showing a duplicate name.
+- Fixed the editor warning by loading styles inside the canvas.
+- Fixed the welcome notice disappearing before dismissal was saved.
+- Fixed the welcome notice offering to install Otter Blocks when already installed.
+- Updated dependencies
+
 ##### [Version 1.0.16](https://github.com/Codeinwp/fork/compare/v1.0.15...v1.0.16) (2026-11-05)
 
 - Updated dependencies

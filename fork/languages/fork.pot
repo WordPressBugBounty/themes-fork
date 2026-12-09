@@ -2,40 +2,40 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: friends@themeisle.com\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-09T07:21:00+00:00\n"
 "Project-Id-Version: Fork\n"
 "Report-Msgid-Bugs-To: https://github.com/Codeinwp/fork/issues\n"
-"Last-Translator: friends@themeisle.com\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-05T21:28:43+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: fork\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 msgid "Fork"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:3
 msgid "https://themeisle.com/themes/fork/"
 msgstr ""
 
 #. Description of the theme
-#: style.css
+#: style.css:9
 msgid "Fork is a modern, minimalistic theme that is fully compatible with full-site-editing. This powerful theme offers a range of patterns that make it perfect for simple design is suitable for a wide range of purposes, including blogs, small businesses, startups, agencies, firms, e-commerce shops, personal portfolio sites, and more. It also comes with several style variations to suit your unique aesthetic."
 msgstr ""
 
 #. Author of the theme
-#: style.css
+#: style.css:4
 msgid "ThemeIsle"
 msgstr ""
 
 #. Author URI of the theme
-#: style.css
+#: style.css:5
 msgid "https://themeisle.com"
 msgstr ""
 
@@ -55,94 +55,102 @@ msgstr ""
 msgid "You appear to be running the Fork theme from source code. Please finish installation by running %s."
 msgstr ""
 
-#: inc/Admin.php:66
+#: inc/Admin.php:68
 msgid "Dismiss"
 msgstr ""
 
-#: inc/Admin.php:67
+#: inc/Admin.php:69
 msgid "Fork recommends"
 msgstr ""
 
-#: inc/Admin.php:68
-#: inc/Admin.php:187
+#: inc/Admin.php:70
+#: inc/Admin.php:186
 msgid "Learn More"
 msgstr ""
 
 #. translators: %s: FSE Design Pack:
-#: inc/Admin.php:71
+#: inc/Admin.php:73
 #, php-format
 msgid "%s Access a collection of 40+ layout patterns ready to import to your website"
 msgstr ""
 
-#: inc/Admin.php:150
+#: inc/Admin.php:149
 msgid "Activating"
 msgstr ""
 
-#: inc/Admin.php:151
+#: inc/Admin.php:150
 msgid "Installing"
 msgstr ""
 
-#: inc/Admin.php:152
+#: inc/Admin.php:151
 msgid "Done"
 msgstr ""
 
-#: inc/Admin.php:160
+#: inc/Admin.php:159
 msgid "Otter Blocks preview"
 msgstr ""
 
 #. translators: %s: Otter Blocks
-#: inc/Admin.php:166
+#: inc/Admin.php:165
 #, php-format
 msgid "Power up your website building experience with %s!"
 msgstr ""
 
-#: inc/Admin.php:170
+#: inc/Admin.php:169
 msgid "Otter is a Gutenberg Blocks page builder plugin that adds extra functionality to the WordPress Block Editor (also known as Gutenberg) for a better page building experience without the need for traditional page builders."
 msgstr ""
 
 #. translators: %s: Otter Blocks
-#: inc/Admin.php:180
+#: inc/Admin.php:179
 #, php-format
 msgid "Activate %s"
 msgstr ""
 
 #. translators: %s: Otter Blocks
-#: inc/Admin.php:182
+#: inc/Admin.php:181
 #, php-format
 msgid "Install & Activate %s"
 msgstr ""
 
 #. translators: %1$s - plugin name, %2$s - HTML tag, %3$s - discount.
-#: inc/Admin.php:355
+#: inc/Admin.php:347
 #, php-format
 msgid "Enhance %1$s with %2$s– up to %3$s OFF in our biggest sale of the year. Limited time only."
 msgstr ""
 
-#: inc/Admin.php:380
+#: inc/Admin.php:372
 msgid "try a different style variation"
 msgstr ""
 
-#: inc/Admin.php:381
+#: inc/Admin.php:373
 msgid "edit your header and footer"
 msgstr ""
 
-#: inc/Admin.php:382
+#: inc/Admin.php:374
 msgid "add sections from your theme's patterns"
 msgstr ""
 
-#: inc/Admin.php:385
+#: inc/Admin.php:377
 msgid "Show me Fork's style variations and apply the one with the warmest palette."
 msgstr ""
 
-#: inc/Admin.php:386
+#: inc/Admin.php:378
 msgid "Make my header sticky with the menu centered under the logo."
 msgstr ""
 
-#: inc/Admin.php:387
+#: inc/Admin.php:379
 msgid "Add a hero pattern with a big heading and a button to the top of my home page."
 msgstr ""
 
-#: inc/Block_Patterns.php:62
+#: inc/Admin.php:397
+msgid "Documentation"
+msgstr ""
+
+#: inc/Admin.php:402
+msgid "Community Forum"
+msgstr ""
+
+#: inc/Block_Patterns.php:61
 msgid "Fork Patterns"
 msgstr ""
 
@@ -255,8 +263,7 @@ msgid "I’m Joshua Barnes, a freelancer illustrator and writer"
 msgstr ""
 
 #: inc/patterns/front-page-hero.php:18
-#: inc/patterns/hero-with-feature-boxes.php:38
-msgid "Hero with feature boxes"
+msgid "Front page hero"
 msgstr ""
 
 #: inc/patterns/front-page-hero.php:26
@@ -293,6 +300,10 @@ msgstr ""
 
 #: inc/patterns/hero-cover-with-title-and-button.php:40
 msgid "This is a button"
+msgstr ""
+
+#: inc/patterns/hero-with-feature-boxes.php:38
+msgid "Hero with feature boxes"
 msgstr ""
 
 #: inc/patterns/posts-section.php:16

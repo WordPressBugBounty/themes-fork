@@ -15,7 +15,7 @@
 use Fork\Assets_Manager;
 
 return array(
-	'title'      => __( 'Hero with feature boxes', 'fork' ),
+	'title'      => __( 'Front page hero', 'fork' ),
 	'categories' => array( 'fork' ),
 	'content'    => '
 <!-- wp:group {"style":{"spacing":{"padding":{"top":"64px","bottom":"64px"},"margin":{"top":"0px","bottom":"0px"},"blockGap":"40px"}},"layout":{"type":"constrained"}} -->
